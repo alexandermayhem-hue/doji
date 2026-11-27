@@ -167,3 +167,51 @@ table.layered-table{display:block;width:100%;border-collapse:separate;border-spa
 .range-boundary::-moz-range-track{height:2px;background:transparent;border:0;border-radius:0}
 .range-boundary::-moz-range-progress{background:transparent}
 .range-boundary::-moz-range-thumb{width:20px;height:20px;background:#fcfcfc;border:0;border-radius:50%;pointer-events:auto;cursor:ew-resize;box-shadow:0 3px 5px #0005}
+/* Review refinements: fluid charts, shared glass surfaces and anchored menus. */
+.token-table .spark-slot{width:100%;height:44px}
+.token-table .spark-slot img{position:static;width:100%;height:100%;object-fit:fill;display:block}
+.token-table .spark-slot.negative-spark img{transform:scaleX(-1)}
+.liquidity-modes>button.active,.liquidity-modes>button.active:hover,.shape.active,.shape.active:hover{border-color:var(--blue)}
+.range-inputs label{cursor:text;background:#1a1a1a;border:.66px solid #f5fbff29;box-shadow:inset 0 .5px .4px #ebf6ff6b,inset 0 -4px 3px -3px #e0e5ff29,inset 0 -2px 4px #c2cbff0f,0 6px 16px -4px #00000047;border-radius:8px}
+.range-inputs label:hover{background:#242424}
+.range-inputs input,.range-inputs input:focus,.range-inputs input:focus-visible{outline:0;appearance:textfield;-moz-appearance:textfield}
+.range-inputs input::-webkit-inner-spin-button,.range-inputs input::-webkit-outer-spin-button{appearance:none;margin:0}
+.pool-view .board-tabs .tab,.board-tabs .tab.active{font-size:13px;font-weight:500}
+.pnl-tooltip{padding:12px;border:0;outline:.66px solid #f5fbff29;outline-offset:-.66px;border-radius:8px;background:#ffffff14;backdrop-filter:blur(6px);box-shadow:0 6px 16px -4px #00000047,inset 0 .5px .4px #ebf6ff6b,inset 0 -4px 3px -3px #e0e5ff29,inset 0 -2px 4px #c2cbff0f}
+.pnl-tooltip strong{font-size:19px;line-height:24px;font-weight:600;letter-spacing:0;display:block;margin:0;text-shadow:0 2px 8px #0e1a4e52}
+.pnl-tooltip .total-pnl-values{margin-top:4px}.pnl-change.loss{color:var(--red);background:#ff636318}
+.range-grip{position:absolute;top:20px;width:1px;height:74px;background:#fcfcfc;touch-action:none;cursor:ew-resize;z-index:3}
+.range-grip:before{content:'';position:absolute;left:-8px;top:0;width:17px;height:74px}
+.range-grip>i{position:absolute;top:0;left:0;width:9px;height:20px;background:#fcfcfc}
+.range-grip>i:after{content:'';position:absolute;top:6px;left:3px;width:3px;height:8px;border-left:1px solid #0f0f0f;border-right:1px solid #0f0f0f}
+.range-tag{position:absolute;top:0;left:9px;min-width:38px;padding:3px 5px;background:#ffffff14;color:#fcfcfc;font-size:10px;line-height:14px;white-space:nowrap}
+.range-grip.start .range-tag{left:auto;right:0}.range-grip.start>i{left:-8px}.range-grip.start .range-tag{right:8px}
+.range-chart input.range-boundary{z-index:4}
+.perp-leverage{appearance:none;-webkit-appearance:none;height:20px;background:transparent;outline:none!important;box-shadow:none}
+.perp-leverage::-webkit-slider-runnable-track{height:2px;background:#242424;border:0;border-radius:0;box-shadow:none}
+.perp-leverage::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;margin-top:-7px;width:16px;height:16px;border-radius:50%;background:var(--blue);border:0;box-shadow:none}
+.perp-leverage::-moz-range-track{height:2px;background:#242424;border:0;box-shadow:none}.perp-leverage::-moz-range-progress{height:2px;background:var(--blue)}
+.perp-leverage::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--blue);border:0;box-shadow:none}
+#overlay:has(.anchored-popover){background:transparent;backdrop-filter:none;pointer-events:none;padding:0;display:block}
+.anchored-popover{position:fixed;pointer-events:auto;max-height:calc(100vh - 80px);overflow:auto}
+.pool-popover{width:min(720px,calc(100vw - 16px));border-radius:12px;padding:12px;animation:enter 120ms ease-out}
+.app-popover{width:212px;border-radius:16px;background:rgba(26,26,26,.48);backdrop-filter:blur(16px);box-shadow:0 0 0 1px #0a0a0a,inset 0 -.5px #fff3,inset 0 .5px #fff3,inset 0 -2px 4px #ffffff0a,inset 0 -2px 6px #ffffff14;overflow:hidden;animation:enter 120ms ease-out}
+.app-menu-items{padding:4px;display:flex;flex-direction:column;gap:2px}
+.app-menu-row{display:flex;align-items:center;gap:12px;padding:4px;border-radius:12px;width:100%;text-align:left;height:44px}
+.app-menu-row.selected{background:#080808}.app-menu-row:hover{background:#242424}.app-menu-row.selected:hover{background:#0f0f0f}
+.app-menu-row strong{font-size:13px;font-weight:500;line-height:16px}.app-menu-row .muted{font-size:11px;line-height:16px}.app-menu-row .stack{gap:4px}
+.app-menu-row .logo>img:first-child{width:22px;height:20px;object-fit:contain}.app-menu-row:first-child .logo>img:first-child{width:20px;height:19px}
+.app-footer{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-top:1px solid #ffffff29;color:var(--secondary);font-size:13px;font-weight:500;line-height:16px}
+.app-footer img{width:16px;height:16px;transform:rotate(90deg);opacity:.48}.app-footer:hover{background:#ffffff08}.app-footer:hover img{opacity:1}
+/* Figma elem/glassy-02: shared replacement for the former glassy-el surfaces. */
+:root{--glassy-02-shadow:inset 0 2px 6px 2px rgba(0,0,0,.24),0 6px 16px -4px rgba(0,0,0,.24),inset -8px -12px 10px -4px rgba(194,204,255,.04),inset -.5px -.5px .4px rgba(235,246,255,.14),inset .5px .5px 0 rgba(235,246,255,.24)}
+.glass,.segmented,.chart-toolbar .square,.amount-top,.range-inputs label,#header .header-tools>.square,.wallet{box-shadow:var(--glassy-02-shadow);backdrop-filter:blur(6px)}
+.form-content .segmented{box-shadow:var(--glassy-02-shadow);border:.66px solid rgba(245,251,255,.12)}
+.amount-top button{border-radius:8px;box-shadow:var(--glassy-02-shadow);min-height:28px;padding:4px 8px}
+.glass,.segmented,.chart-toolbar .square,.amount-top,.range-inputs label{border-color:rgba(245,251,255,.12)}
+.glass.pool-open{box-shadow:var(--glassy-02-shadow)}
+/* One DOM handle owns its grip, vertical line and round knob. */
+.range-grip:after{content:'';position:absolute;left:-9.5px;top:64px;width:20px;height:20px;background:#fcfcfc;border-radius:50%;box-shadow:0 3px 5px #0005,inset 0 -2px 2px #c2cbff20}
+.range-chart input.range-boundary{opacity:0;pointer-events:none;z-index:0}
+.range-boundary::-webkit-slider-thumb{pointer-events:none}
+.range-boundary::-moz-range-thumb{pointer-events:none}
